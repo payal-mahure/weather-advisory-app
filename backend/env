@@ -1,0 +1,8 @@
+﻿# MONGO_URI disabled due to DNS / network restrictions on this machine
+# MONGO_URI=mongodb+srv://weatherUser:PayalMahure29@cluster0.xgu29vd.mongodb.net/weatherDB?retryWrites=true&w=majority&appName=Cluster0
+
+# OpenWeatherMap API key (replace with your real key)
+API_KEY=your_openweather_api_key_here
+
+# Backend port
+PORT=4000

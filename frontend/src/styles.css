@@ -1,0 +1,93 @@
+body { 
+  background: #0f1724; 
+  color: #e6eef8; 
+  margin: 0; 
+  padding: 0; 
+}
+
+.container { 
+  max-width: 1000px; 
+  margin: 28px auto; 
+  font-family: "Segoe UI", Roboto, Arial; 
+  padding: 12px; 
+}
+
+.header { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  gap: 12px; 
+}
+
+.inputRow { 
+  display: flex; 
+  gap: 8px; 
+  margin-top: 12px; 
+}
+
+.inputRow input { 
+  padding: 8px; 
+  border-radius: 6px; 
+  border: 1px solid #334155; 
+  background: #0b1220; 
+  color: #e6eef8; 
+  min-width: 260px; 
+}
+
+.card { 
+  background: #071027; 
+  padding: 16px; 
+  border-radius: 8px; 
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5); 
+  margin-top: 12px; 
+}
+
+.advisory { 
+  background: linear-gradient(90deg, #182235, #0b1220); 
+  border-left: 4px solid #f59e0b; 
+  padding: 12px; 
+  border-radius: 6px; 
+}
+
+.advisory h3 { 
+  margin: 0 0 8px 0; 
+  color: #ffd580; 
+}
+
+.advisory ul {
+  margin: 8px 0;
+  padding-left: 20px;
+}
+
+.advisory li {
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+.btn { 
+  padding: 8px 12px; 
+  border-radius: 6px; 
+  border: none; 
+  cursor: pointer; 
+  background: #1f6feb; 
+  color: white; 
+  font-weight: 500;
+}
+
+.btn:hover:not(:disabled) {
+  background: #1967d2;
+}
+
+.btn:disabled { 
+  opacity: 0.6; 
+  cursor: not-allowed; 
+}
+
+h2, h3, h4 {
+  margin: 0 0 8px 0;
+}
+
+p {
+  margin: 6px 0;
+  line-height: 1.5;
+}
